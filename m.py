@@ -10,7 +10,7 @@ import datetime
 import os
 
 # ── Cấu hình ───────────────────────────────────────────────
-BOT_TOKEN   = "8385872959:AAGJbMkOejYsveH4ZOtab3gbFV0lgMmEflI"
+BOT_TOKEN   = "8238006913:AAH5V30xBTMGAf1XFkSQQC3TUC73dKaTRKcI"
 ADMIN_IDS   = ["6454123620"]
 USER_FILE   = "users.txt"
 LOG_FILE    = "log.txt"
